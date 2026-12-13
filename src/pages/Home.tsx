@@ -22,6 +22,7 @@ const CHECKOUT_LINKS = {
   business1Year: 'http://lynk.id/usahatokosembako/erp1exgo0ozm/checkout',
   addonScanAi: 'http://lynk.id/usahatokosembako/4ov97x58kov3/checkout',
   addonUpgradeBusiness: 'http://lynk.id/usahatokosembako/o2dp4zkgll1y/checkout',
+  bundleBusinessOnline: 'http://lynk.id/usahatokosembako/z5q64m7g8jz1/checkout',
 }
 
 
@@ -1042,7 +1043,7 @@ export default function Home() {
               <span style={{ color: 'var(--green)' }}>Rapi, Aman, dan Menguntungkan</span>
             </h2>
             <p className="section-sub" style={{ maxWidth: '640px' }}>
-              Pilih paket sesuai skala toko Anda: <strong>Paket Basic Lifetime</strong> untuk beli putus seumur hidup atau <strong>Paket Business</strong> untuk operasional multi-user &amp; banyak toko terlengkap.
+              Pilih paket sesuai skala toko Anda: <strong>Paket Basic Lifetime</strong> untuk beli putus seumur hidup atau <strong>Paket Business</strong> untuk operasional multi-user &amp; banyak toko terlengkap. Mau sekalian jualan online? Ambil <strong>Bundling Business + Toko Online</strong>.
             </p>
           </div>
 
@@ -1290,6 +1291,122 @@ export default function Home() {
             </div>
           </div>
 
+          {/* BUNDLING: PAKET BUSINESS + FITUR TOKO ONLINE (MARKETPLACE) */}
+          <div className="bundle-online-card reveal" id="bundling-toko-online">
+            <div className="bundle-online-badge">
+              <span>🛒</span>
+              <span>Bundling Terlengkap: Kasir + Toko Online</span>
+            </div>
+
+            <div className="bundle-online-grid">
+              {/* Left: offer, price, CTA */}
+              <div className="bundle-online-offer">
+                <h3 className="bundle-online-title">
+                  Bundling Paket Business + Fitur Toko Online (Marketplace)
+                </h3>
+                <p className="bundle-online-sub">
+                  Semua fitur Paket Business, ditambah website toko online sendiri. Pelanggan bisa pesan dari rumah,
+                  stok tetap nyambung dengan kasir di toko.
+                </p>
+
+                <div className="bundle-online-price-row">
+                  <span className="bundle-online-price">Rp 229.000</span>
+                  <span className="bundle-online-period">/ sekali checkout</span>
+                </div>
+
+                <ul className="bundle-online-includes">
+                  <li>
+                    <span className="bundle-online-tick">✓</span>
+                    <span>
+                      <strong>Paket Business 1 Bulan</strong>, dengan semua fitur di kartu Paket Business di atas
+                    </span>
+                  </li>
+                  <li>
+                    <span className="bundle-online-tick">✓</span>
+                    <span>
+                      <strong>Fitur Toko Online</strong> aktif sekali bayar, tidak ditagih lagi
+                    </span>
+                  </li>
+                </ul>
+
+                <button
+                  type="button"
+                  className="bundle-online-cta"
+                  onClick={() =>
+                    handleOpenCheckout(
+                      'Bundling Paket Business + Fitur Toko Online ~ AsistenToko',
+                      'Rp 229.000 (Paket Business 1 Bulan + Fitur Toko Online sekali bayar)',
+                      CHECKOUT_LINKS.bundleBusinessOnline,
+                      'Bundling Business + Toko Online'
+                    )
+                  }
+                >
+                  Ambil Bundling Business + Toko Online →
+                </button>
+
+                <p className="bundle-online-note">
+                  Setelah 1 bulan, Anda cukup perpanjang Paket Business seperti biasa. Fitur Toko Online tetap aktif
+                  tanpa perlu dibeli ulang.
+                </p>
+              </div>
+
+              {/* Right: what the online store adds */}
+              <div className="bundle-online-features">
+                <div className="bundle-online-features-head">Yang Anda dapat dari Fitur Toko Online:</div>
+                <div className="bundle-online-feature-list">
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">🔗</span>
+                    <span>
+                      <strong>Link toko online sendiri</strong> yang permanen, tinggal sebar ke grup WA &amp; status
+                    </span>
+                  </div>
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">🛍️</span>
+                    <span>
+                      <strong>Katalog produk berfoto, keranjang &amp; checkout</strong>, pelanggan pesan sendiri dari HP
+                    </span>
+                  </div>
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">🔄</span>
+                    <span>
+                      <strong>Stok sinkron otomatis dengan kasir</strong>, barang habis di toko langsung habis di online
+                    </span>
+                  </div>
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">🛵</span>
+                    <span>
+                      <strong>Antar atau ambil sendiri</strong>, gratis ongkir dalam radius &amp; tarif per km di luar radius
+                    </span>
+                  </div>
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">💳</span>
+                    <span>
+                      <strong>Bayar via QRIS toko</strong> dengan unggah bukti pembayaran, plus kode promo saat checkout
+                    </span>
+                  </div>
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">📦</span>
+                    <span>
+                      <strong>Kelola semua pesanan dari dashboard</strong>, pelanggan bisa lacak status pesanannya
+                    </span>
+                  </div>
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">📊</span>
+                    <span>
+                      <strong>Laporan penjualan toko online</strong> terpisah dari penjualan kasir
+                    </span>
+                  </div>
+                  <div className="bundle-online-feature">
+                    <span className="bundle-online-icon">🖨️</span>
+                    <span>
+                      <strong>QR code &amp; pamflet siap cetak</strong> untuk ditempel di toko
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           {/* FREE TRIAL 1 HARI BANNER (Tetap Dipertahankan) */}
           <div className="trial-highlight-banner reveal">
             <div>
@@ -1405,6 +1522,18 @@ export default function Home() {
               <div className="faq-body">
                 <p className="faq-ans">
                   <strong>Paket Basic Lifetime (Rp 129.000)</strong> adalah paket beli putus sekali bayar seumur hidup tanpa tagihan bulanan berulang, sudah mendukung login <strong>Banyak Device</strong> (Laptop, Tablet, HP), kasir cepat, struk bluetooth, dan buku kasbon. Sedangkan <strong>Paket Business (mulai Rp 99.000/bulan)</strong> adalah solusi terlengkap untuk toko berkembang yang mengelola <strong>Banyak Cabang Toko</strong> dalam 1 akun, butuh fitur staf kasir &amp; staf gudang terpisah dengan PIN masing-masing, proteksi rahasia modal (HPP) &amp; laba bersih dari kasir, rekap shift kasir, dan AI Vision Scan tanpa batas.
+                </p>
+              </div>
+            </div>
+
+            <div className="faq-item">
+              <button className="faq-btn">
+                <span className="faq-q">Apa isi Bundling Paket Business + Fitur Toko Online, dan apa yang terjadi setelah 1 bulan?</span>
+                <span className="faq-icon">+</span>
+              </button>
+              <div className="faq-body">
+                <p className="faq-ans">
+                  Dengan <strong>Rp 229.000</strong> Anda mendapat <strong>Paket Business 1 Bulan</strong> (semua fitur multi-user, banyak toko, sensor modal, AI Vision Scan) dan <strong>Fitur Toko Online</strong>: link toko online sendiri, katalog berfoto, checkout, pembayaran QRIS, layanan antar atau ambil sendiri, serta stok yang sinkron otomatis dengan kasir. Fitur Toko Online cukup dibayar sekali. Setelah 1 bulan, Anda hanya perlu memperpanjang Paket Business seperti biasa, dan Toko Online tetap aktif tanpa dibeli ulang.
                 </p>
               </div>
             </div>

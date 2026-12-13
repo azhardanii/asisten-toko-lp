@@ -1047,6 +1047,8 @@ export default function Home() {
             </p>
           </div>
 
+          {/* Pricing stack: bundling card moves to the top on mobile (see .pricing-stack CSS) */}
+          <div className="pricing-stack">
           {/* Main 2-Column Layout: Paket Basic Lifetime (Left) + Paket Business (Right) */}
           <div className="pricing-v2-layout reveal">
             {/* LEFT COLUMN / TOP ON MOBILE: PAKET BASIC LIFETIME */}
@@ -1341,7 +1343,7 @@ export default function Home() {
                     )
                   }
                 >
-                  Ambil Bundling Business + Toko Online →
+                  Ambil Bundling Business + Toko Online
                 </button>
 
                 <p className="bundle-online-note">
@@ -1405,6 +1407,8 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+
           </div>
 
           {/* FREE TRIAL 1 HARI BANNER (Tetap Dipertahankan) */}

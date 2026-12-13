@@ -5670,3 +5670,17 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Pricing stack: on stacked (mobile/tablet) layout, show the bundling card first */
+.pricing-stack {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1024px) {
+  .pricing-stack .bundle-online-card {
+    order: -1;
+    margin-top: 18px;
+    margin-bottom: 44px;
+  }
+}

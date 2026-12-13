@@ -5684,3 +5684,36 @@
     margin-bottom: 44px;
   }
 }
+
+/* Bundling price saving line */
+.bundle-online-price-row {
+  margin-bottom: 10px;
+}
+
+.bundle-online-saving {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.bundle-online-strike {
+  color: #a7f3d0;
+  text-decoration: line-through;
+  font-weight: 700;
+}
+
+.bundle-online-saving-pill {
+  background: rgba(250, 204, 21, 0.18);
+  border: 1px solid rgba(250, 204, 21, 0.6);
+  color: #fde047;
+  padding: 3px 10px;
+  border-radius: 100px;
+  font-weight: 800;
+}
+
+.bundle-online-saving-text {
+  color: #a7f3d0;
+}
